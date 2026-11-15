@@ -83,10 +83,10 @@ I'm a restless mind that enjoys learning, exploring, and consistently getting a 
 </td>
 <td>
 
-**Beyond Good and Evil**
-*by Friedrich Nietzsche*
+**tuesdays with Morrie**
+*by Mitch Albom*
 
-A few pages in - the kind of book you read slowly on purpose, not because it's dense, but because it deserves the pause.
+To know how to die is to know how to live.
 
 </td>
 </tr>
