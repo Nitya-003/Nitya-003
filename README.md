@@ -66,11 +66,11 @@ I'm a restless mind that enjoys learning, exploring, and consistently getting a 
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,java,js,solidity,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,js,solidity,html,css&theme=dark" />
 
 **Frameworks & Tools**
 
-<img src="https://skillicons.dev/icons?i=react,threejs,nodejs,express,mongodb,vscode,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,vscode,git&theme=dark" />
 
 <br/>
 
