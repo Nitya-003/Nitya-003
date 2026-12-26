@@ -94,19 +94,6 @@ To know how to die is to know how to live.
 
 <br/>
 
-## Beyond the Terminal
-
-Some evenings are for code. Others are for the board.
-
-<div align="center">
-
-<a href="https://www.chess.com/member/nitya_1103">
-<img src="https://img.shields.io/badge/Chess.com-nitya__1103-171717?style=for-the-badge&logo=chessdotcom&logoColor=6B4226&labelColor=171717" />
-</a>
-
-</div>
-
-<br/>
 
 ## Chronicles of Contribution
 
